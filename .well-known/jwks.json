@@ -1,0 +1,10 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "n": "AOUvNcBeunuLsGvm9Hv3y-RsgpRHyVzA5plgfGnzK5Bhif8HWUaM2LlNMu7cnRVJtEgYV5O3YFGb2ksxDEsIsDohjDkU3kHywY-yHZEfJCAwQ0nq2NE3HMRCEWLajcSr8b42jcaQgAmByZngorLQKETihG4SSiIc4qA9XUV6Xzgg6PHeHCcK-f8E1ShF7LFh3Y40ETHgSwN4Zo38YOn985zTXo29O-J3o100Bds7FOHw6w1dq9Y7g9rU8KZTLXFB-yblyGy4wK4oi_RvObq4mel2QUNmQH1AQXBxg6C7QOjWtzTFwfb3uZnouiUUD84OnLHC8dfCLYe93_lQAAuY93s",
+      "e": "AQAB"
+    }
+  ]
+}
